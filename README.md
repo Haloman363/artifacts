@@ -9,17 +9,11 @@ Installable to a phone home screen; each app is reachable from a tile grid on th
 
 | App | Route | Description |
 |-----|-------|-------------|
-| Lunch Quest | `/lunch-quest` | Lunch picker as an RPG quest |
-| Nick System | `/nick-measurement` | Joke measurement-conversion tool |
-| Brainrot | `/brainrot` | Brainrot slang translator |
 | Subnet Calc | `/subnet-calc` | IPv4 subnet/CIDR calculator |
 | Pomodoro | `/pomodoro` | Pomodoro timer |
-| Claudagotchi | `/tamagotchi` | Lobster tamagotchi virtual pet |
 | Car Maintenance | `/car-maintenance` | Service tracking by mileage and date, with due/overdue notifications |
 | Peptides | `/peptides` | Peptide/supplement tracker with dose calculator and metrics log |
-| Savings | `/savings` | Savings buckets with transaction log |
 | Dolos://21 | `/dolos21` | Terminal-styled blackjack game |
-| Hamstershaker | `/hamstershaker` | Hamster clicker game |
 | Zombies EE Manual | `/zombies-ee-manual` | CoD Zombies easter egg step guide |
 | Elden Map | `/elden-map` | Elden Ring–styled GPS navigation with turn-by-turn directions |
 | Dog Vision | `/dog-vision` | See photos or the live camera the way a dog does (dichromatic color) |
@@ -60,7 +54,6 @@ hub. They keep their own dependencies and build pipelines and are not routed or 
 | `elden-map/` | `/elden-map` |
 | `cod-zombies-ee-manual/` | `/zombies-ee-manual` |
 | `dolos21-for-claude-code/` | `/dolos21` |
-| `hamstershaker/` | `/hamstershaker` |
 
 ## Development
 

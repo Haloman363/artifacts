@@ -4,24 +4,6 @@ import { useRegisterSW } from "virtual:pwa-register/react";
 
 const APPS = [
   {
-    path: "/lunch-quest",
-    icon: "⚔️",
-    title: "Lunch Quest",
-    bg: "bg-yellow-900",
-  },
-  {
-    path: "/nick-measurement",
-    icon: "🦅",
-    title: "Nick System",
-    bg: "bg-orange-900",
-  },
-  {
-    path: "/brainrot",
-    icon: "🧠",
-    title: "Brainrot",
-    bg: "bg-purple-900",
-  },
-  {
     path: "/subnet-calc",
     icon: "🌐",
     title: "Subnet Calc",
@@ -32,12 +14,6 @@ const APPS = [
     icon: "🍅",
     title: "Pomodoro",
     bg: "bg-red-900",
-  },
-  {
-    path: "/tamagotchi",
-    icon: "🦞",
-    title: "Claudagotchi",
-    bg: "bg-purple-950",
   },
   {
     path: "/car-maintenance",
@@ -52,22 +28,10 @@ const APPS = [
     bg: "bg-blue-900",
   },
   {
-    path: "/savings",
-    icon: "💰",
-    title: "Savings",
-    bg: "bg-yellow-900",
-  },
-  {
     path: "/dolos21",
     icon: "🂡",
     title: "Dolos://21",
     bg: "bg-emerald-950",
-  },
-  {
-    path: "/hamstershaker",
-    icon: "🐹",
-    title: "Hamstershaker",
-    bg: "bg-stone-900",
   },
   {
     path: "/zombies-ee-manual",
