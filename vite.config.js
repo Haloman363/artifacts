@@ -29,6 +29,17 @@ export default defineConfig({
         // keep the hub's SPA fallback from answering its navigations.
         navigateFallbackDenylist: [/^\/artifacts\/dither-kit\//],
         runtimeCaching: [
+          // Zombies manual: wiki guides and images stay readable offline once viewed
+          {
+            urlPattern: /^https:\/\/callofduty\.fandom\.com\/api\.php.*/i,
+            handler: "StaleWhileRevalidate",
+            options: { cacheName: "cod-wiki-pages", expiration: { maxEntries: 80, maxAgeSeconds: 60 * 60 * 24 * 90 } },
+          },
+          {
+            urlPattern: /^https:\/\/static\.wikia\.nocookie\.net\/callofduty\//i,
+            handler: "CacheFirst",
+            options: { cacheName: "cod-wiki-images", cacheableResponse: { statuses: [0, 200] }, expiration: { maxEntries: 300, maxAgeSeconds: 60 * 60 * 24 * 90, purgeOnQuotaError: true } },
+          },
           {
             urlPattern: /^https:\/\/fonts\.googleapis\.com\/.*/i,
             handler: "CacheFirst",
